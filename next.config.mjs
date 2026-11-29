@@ -14,6 +14,12 @@ const nextConfig = {
         hostname: 'weather.doctorpok.io',
         port: '',
         pathname: '/**',
+      },
+      {
+        protocol: "https",
+        hostname: "auth.doctorpok.io",
+        port: '',
+        pathname: "/**"
       }
     ],
   },

@@ -31,6 +31,23 @@
   },
   "projects": [
     {
+      "title": "Oh-My-SSO",
+      "imgs": [
+        "https://auth.doctorpok.io/og-image.png?theme=dark"
+      ],
+      "logo": "https://sso.doctorpok.io/icon.svg",
+      "description": "Oh My SSO est un serveur d'authentification unique open source, écrit en Go et hébergé par soi-même. Il connecte les applications internes via OpenID Connect, OAuth 2.0 et SAML, avec une console de compte et une console d'administration.",
+      "github": "https://github.com/DoctorPok42/Oh-My-SSO",
+      "status": "wip",
+      "year": 2026,
+      "tags": [
+        "SSO",
+        "Authentication",
+        "Security",
+        "Next.js"
+      ]
+    },
+    {
       "title": "CrabS3",
       "imgs": [
         "https://crabs3.doctorpok.io/opengraph-image"
