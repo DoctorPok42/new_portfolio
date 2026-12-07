@@ -35,7 +35,7 @@
       "imgs": [
         "https://auth.doctorpok.io/og-image.png?theme=dark"
       ],
-      "logo": "https://sso.doctorpok.io/icon.svg",
+      "logo": "https://auth.doctorpok.io/mail-logo.png?v=2",
       "description": "Oh My SSO est un serveur d'authentification unique open source, écrit en Go et hébergé par soi-même. Il connecte les applications internes via OpenID Connect, OAuth 2.0 et SAML, avec une console de compte et une console d'administration.",
       "github": "https://github.com/DoctorPok42/Oh-My-SSO",
       "status": "wip",
